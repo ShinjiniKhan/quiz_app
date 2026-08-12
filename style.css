@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ddd5c7;
+}
+
+.content {
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.hide {
+  display: none;
+}
+
+.start-screen h1 {
+  font-size: 2.3rem;
+  color: #ff5a5f;
+  margin-bottom: 1.2rem;
+}
+
+.start-screen p {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+#rsrt-btn,
+#srt-btn {
+  background-color: #e05a47;
+  color: #ffffff;
+  padding: 10px 12px;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#rsrt-btn:hover,
+#srt-btn:hover {
+  background-color: #c94735;
+}
+
+.ques h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.score {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.opts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.opts button {
+  padding: 0.3rem 0.6rem;
+  border-radius: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #fff2d7;
+  border: 1px solid #eadbce;
+  color: #2c221e;
+}
+
+.opts button:hover {
+  background-color: #f3caa1;
+  border-color: #36c1fc;
+}
+
+.opts button.correct {
+  background-color: #81f8bb;
+  border-color: #10b981;
+  color: #065f46;
+}
+
+.opts button.incorrect {
+  background-color: #f8adad;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.opts button:disabled {
+  cursor: not-allowed;
+}
+
+.progress-bar {
+  height: 6px;
+  width: 100%;
+  background-color: #e0f2fe;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#bar {
+  height: 100%;
+  width: 20%;
+  background-color: #e05a47;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.result-screen h2 {
+  font-size: 1.8rem;
+  color: #e05a47;
+  margin-bottom: 1.2rem;
+}
+
+.res-box {
+  background-color: #ffedc9;
+  margin-bottom: 2rem;
+  border: none;
+  border-radius: 14px;
+  padding: 1.2rem 1rem;
+}
+
+.res-box p {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.res-box h3 {
+  font-size: 1.7rem;
+  color: #e05a47;
+}
